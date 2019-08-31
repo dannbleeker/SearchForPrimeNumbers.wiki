@@ -4,6 +4,8 @@ for - used a for loop to loop over all the numbers in the interval
 
 Note that CheckForPrime6 is the best algorithm, however, there is not really a better solution for whl, wsa or for. More testing is needed.
 
+While each table represents a unique test done on one machine, each table can be done on different machines. The internal relative position/result of the test within a table can, therefore, be used, but an overall comparison of the times can not.
+
 ***
 
 **Searching from 200 to 400 (interval: 200)**
@@ -62,3 +64,14 @@ Note that CheckForPrime6 is the best algorithm, however, there is not really a b
 |Function|While|While skip ahead|For|
 |---|------|---|
 |CheckForPrime6|50.292510.552|529.251|
+
+**Searching from 1.000.000 to 2.000.000 (interval: 1.000.000)**
+
+|Function|While|While skip ahead|For|
+|---|---|---|---|
+|CheckForPrime1|16.078|14.665||
+|CheckForPrime2|23.9532|21.5605||
+|CheckForPrime3|25.6407|21.091||
+|CheckForPrime4|12894.9781|12738.8425||
+|CheckForPrime5|11.5815|||
+|CheckForPrime6|9.7153|||
