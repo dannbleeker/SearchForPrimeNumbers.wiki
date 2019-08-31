@@ -22,7 +22,7 @@ While each table represents a unique test done on one machine, each table can be
 **Searching from 100.000 to 200.000 (interval: 100.000)**
 
 |Function|While|While skip ahead|For|
-|---|---|---|---|
+| --- | --- | --- | --- |
 |CheckForPrime1|0.8063|0.7147|15.279|
 |CheckForPrime2|12.418|11.394|24.082|
 |CheckForPrime3|12.275|11.934|20.835|
