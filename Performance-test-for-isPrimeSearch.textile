@@ -4,6 +4,8 @@ for - used a for loop to loop over all the numbers in the interval
 
 Note that CheckForPrime6 is the best algorithm, however, there is not really a better solution for whl, wsa or for. More testing is needed.
 
+***
+
 Searching from 200 to 400 (interval: 200)		
 CheckForPrime1 (whl): 0.0011	CheckForPrime1 (wsa): 0.0006	CheckForPrime1 (for): 0.0005
 CheckForPrime2 (whl): 0.0006	CheckForPrime2 (wsa): 0.0004	CheckForPrime2 (for): 0.0003
