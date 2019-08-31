@@ -6,6 +6,8 @@ Note that CheckForPrime6 is the best algorithm, however, there is not really a b
 
 While each table represents a unique test done on one machine, each table can be done on different machines. The internal relative position/result of the test within a table can, therefore, be used, but an overall comparison of the times can not.
 
+Lowest number per table is marked with *. Note that not all tests have been performed with all algorithms. This have been dependent on what has been under investigation.
+
 ***
 
 **Searching from 200 to 400 (interval: 200)**
