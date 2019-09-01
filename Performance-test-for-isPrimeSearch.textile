@@ -53,9 +53,9 @@ Lowest number per table is marked with *. Note that not all tests have been perf
 **Searching from 1.000.000 to 2.000.000 (interval: 1.000.000)**
 
 |Function|While|While skip ahead|For|
-|CheckForPrime1|16.078|14.665||
-|CheckForPrime2|23.9532|21.5605||
-|CheckForPrime3|25.6407|21.091||
-|CheckForPrime4|12894.9781|12738.8425||
-|CheckForPrime5|11.5815|||
-|CheckForPrime6|9.7153|||
+|CheckForPrime1|16.078|14.665|13.6017|
+|CheckForPrime2|23.9532|21.5605|20.5047|
+|CheckForPrime3|25.6407|21.091|20.1112|
+|CheckForPrime4|12894.9781|12738.8425|12184.6509|
+|CheckForPrime5|11.5815|11.2439|10.7628|
+|CheckForPrime6|9.7153|9.0733|9.0991|
