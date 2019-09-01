@@ -6,8 +6,9 @@ Note that CheckForPrime6 is the best algorithm, however, there is not really a b
 
 While each table represents a unique test done on one machine, each table can be done on different machines. The internal relative position/result of the test within a table can, therefore, be used, but an overall comparison of the times can not.
 
-Lowest number per table is marked with *. Note that not all tests have been performed with all algorithms. This have been dependent on what has been under investigation.
+Lowest number per table is marked with *. Note that not all tests have been performed with all algorithms. This has been dependent on what has been under investigation.
 
+Results have shown that an ordinary while loop is almost never faster than wsa or for. The results where it was the fastest have been rerun, and the CheckPrime6 was the slowest with the while loop. Original results kept on the page but must be due to some fluke on the test machine.
 ***
 
 **Searching from 200 to 400 (interval: 200)**
@@ -58,4 +59,15 @@ Lowest number per table is marked with *. Note that not all tests have been perf
 |CheckForPrime3|25.6407|21.091|20.1112|
 |CheckForPrime4|12894.9781|12738.8425|12184.6509|
 |CheckForPrime5|11.5815|11.2439|10.7628|
-|CheckForPrime6|9.7153|9.0733|9.0991|
+|CheckForPrime6|9.7153|9.0733*|9.0991|
+
+
+**Searching from 0 to 100.000.000 (interval: 100.000.000)**
+
+|Function|While|While skip ahead|For|
+|CheckForPrime6|1352.1654|1340.9117|1321.2643*|
+
+**Searching from 100.000 to 200.000 (interval: 100.000)**
+
+|Function|While|While skip ahead|For|
+|CheckForPrime6|0.1438|0.1228*|0.123|
